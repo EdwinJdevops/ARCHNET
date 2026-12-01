@@ -31,3 +31,5 @@ Use the [EKS and Cloud Posse examples](.github/workflows/full-module-iam.yml) fo
 [Deployment safety and local Kubernetes](docs/DEPLOYMENT_SAFETY.md) · [Engineering audit](docs/ENGINEERING_AUDIT.md) · [Maintainer contact](MAINTAINERS.md) · [Apache 2.0](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 For prerequisites, adaptation steps and a fair native Terraform comparison, see the [engineer adoption guide](docs/ADOPTION.md).
+
+For the verified UK Trade module layout, use the [nine-line reusable workflow caller](docs/REUSABLE_IAM.md).
