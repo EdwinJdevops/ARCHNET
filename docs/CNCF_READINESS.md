@@ -29,3 +29,5 @@ A hosted production service has no implemented deployment, authenticated user in
 Release gate for adapting a recipe: pin the input repository and toolchain, run the original assertion, apply a controlled regression, confirm the expected diagnostic, and retain the CI evidence. Recheck branch protection if matrix context names change.
 
 Security evidence includes the redacted historical secret scan in SECRET_AUDIT.md and HIGH/CRITICAL CI filesystem scanning. A full semantic security assessment and complete transitive dependency licensing inventory remain open.
+## 3 December update
+ROADMAP.md and ADOPTERS.md now provide direct application links. The reusable workflow passed original and mutation controls, with a nine-line caller versus the previous 73-line workflow. This establishes configuration reduction within the supported UK Trade layout. Independent adoption, dependency licensing review, trademark review and foundation eligibility remain unresolved. These are separate from CI correctness.
